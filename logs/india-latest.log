@@ -1,8 +1,170 @@
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: DUMMYHEG.NS"}}}
-$DUMMYHEG.NS: No data found, symbol may be delisted
+Downloading prices for 496 tickers ...
+Latest bar dates across universe: 2026-11-30: 495
+[Layer A] evaluating fundamentals for 479 stocks ...
+  50/479
+  100/479
+  150/479
+  200/479
+  250/479
+  300/479
+  350/479
+  400/479
+  450/479
+# INDIA Quality Momentum - signals from 2026-11-30 close
 
-1 Failed download:
-['DUMMYHEG.NS']: No data found, symbol may be delisted
-Downloading prices for 497 tickers ...
-Latest bar dates across universe: 2026-11-26: 495
-WARNING: fetched data ends 2026-11-26, older than last processed session 2026-11-27. Yahoo returned stale data; skipping (nothing to overwrite).
+Data: Yahoo Finance (yfinance), fetched 2026-11-30 15:58 IST. Universe 495 stocks; 142 in a confirmed or emerging uptrend (fundamentals refreshed today).
+
+## BUY (place before next open)
+
+| Ticker | Setup | Score | Last close | Limit (max) | Stop | Disaster GTT | Shares | Value |
+|---|---|---|---|---|---|---|---|---|
+| [SHYAMMETL.NS](https://www.screener.in/company/SHYAMMETL/) | pullback20 | 0.74 | ₹1,319.00 | ₹1,384.95 | ₹1,260.30 | ₹1,160.72 | 6 | ₹7,914 |
+| [TECHM.NS](https://www.screener.in/company/TECHM/) | pullback20 | 0.73 | ₹950.50 | ₹998.03 | ₹874.46 | ₹836.44 | 8 | ₹7,604 |
+
+Skip a buy if the stock opens above its limit (11.6). After buying, add a row to `data/india/positions.csv` with your actual fill price and the stop.
+
+### Proof: SHYAMMETL.NS (Capital Goods)
+
+Setup: dipped to rising 20DMA, pullback vol 0.28x avg, closed above prior high.
+
+| Rule | Check | Value | Threshold | Result |
+|---|---|---|---|---|
+| 2.1 | Market cap | ₹36,719 cr | ₹5,000 cr | pass (scored) |
+| 2.2 | Avg ROCE (4y) | 11.7% | 10.0% | pass (scored) |
+| 2.3/2.10 | ROCE each of last 3y | 9.5% | 10.0% | miss (scored) |
+| 2.4 | Sales CAGR (3y) | 13.6% | 10.0% | pass (scored) |
+| 2.5 | Profit CAGR (3y) | 7.9% | 12.0% | miss (scored) |
+| 2.6 | Debt / Equity | 0.09 | 0.50 | pass (scored) |
+| 2.7 | OCF / Net profit (cum.) | 1.82 | 0.80 | pass (scored) |
+| 3.1 | Qtr sales YoY | 33.4% | 15.0% | pass (scored) |
+| 3.2 | Qtr profit YoY | 88.5% | 20.0% | pass (scored) |
+| 3.3 | Profit growth acceleration | n/a | 0.0% | unverified (scored) |
+| 3.4 | Qtr EBITDA YoY | 40.8% | 15.0% | pass (scored) |
+| 4.1 | Trend stage confirmed or emerging | Confirmed uptrend | confirmed/emerging | pass |
+| 4.2 | 50DMA rising (vs 10d ago) | 1178.78 vs 1132.65 | higher | pass (scored) |
+| 4.2b | 200DMA rising (vs 20d ago) | 989.52 vs 942.83 | higher | pass (scored) |
+| 4.3 | 50/200 cross (fresh = tag, not a filter) | crossed 121 sessions ago | <= 30 sessions | miss (scored) |
+| 4.4 | Close / 52w low | 1.78 | 1.30 | pass (scored) |
+| 4.5 | Close / 52w high | 0.95 | 0.75 | pass (scored) |
+| 4.6 | 6m return percentile | 0.91 | 0.70 | pass (scored) |
+| 4.7 | 3m return vs benchmark | 26.8% vs 3.5% | higher | pass (scored) |
+| 5.3 | P/E (hard cap, positive EPS) | 27.08 | 100.00 | pass |
+| 5.1 | P/E vs own median | 1.18 | 1.30 | pass |
+| 5.2 | PEG | 3.44 | 2.00 | FAIL |
+| 5 | Valuation (5.1 or 5.2) | n/a | n/a | pass |
+
+Check manually before buying: promoter pledge < 5% and promoter holding not down > 2 pts over 4 quarters (2.8, 2.9); not in NSE ASM/GSM surveillance (1.3) ([research page](https://www.screener.in/company/SHYAMMETL/)).
+
+### Proof: TECHM.NS (Information Technology)
+
+Setup: dipped to rising 20DMA, pullback vol 0.64x avg, closed above prior high.
+
+| Rule | Check | Value | Threshold | Result |
+|---|---|---|---|---|
+| 2.1 | Market cap | ₹168,508 cr | ₹5,000 cr | pass (scored) |
+| 2.2 | Avg ROCE (4y) | 17.7% | 10.0% | pass (scored) |
+| 2.3 | ROCE each of last 3y | 11.7% | 8.0% | pass (scored) |
+| 2.4 | Sales CAGR (3y) | 2.2% | 10.0% | miss (scored) |
+| 2.5 | Profit CAGR (3y) | -0.1% | 12.0% | miss (scored) |
+| 2.6 | Debt / Equity | 0.07 | 0.50 | pass (scored) |
+| 2.7 | OCF / Net profit (cum.) | 1.47 | 0.80 | pass (scored) |
+| 3.1 | Qtr sales YoY | 21.2% | 15.0% | pass (scored) |
+| 3.2 | Qtr profit YoY | 39.0% | 20.0% | pass (scored) |
+| 3.3 | Profit growth acceleration | n/a | 0.0% | unverified (scored) |
+| 3.4 | Qtr EBITDA YoY | 33.3% | 15.0% | pass (scored) |
+| 4.1 | Trend stage confirmed or emerging | Confirmed uptrend | confirmed/emerging | pass |
+| 4.2 | 50DMA rising (vs 10d ago) | 839.98 vs 816.92 | higher | pass (scored) |
+| 4.2b | 200DMA rising (vs 20d ago) | 754.15 vs 745.29 | higher | pass (scored) |
+| 4.3 | 50/200 cross (fresh = tag, not a filter) | crossed 82 sessions ago | <= 30 sessions | miss (scored) |
+| 4.4 | Close / 52w low | 1.51 | 1.30 | pass (scored) |
+| 4.5 | Close / 52w high | 1.00 | 0.75 | pass (scored) |
+| 4.6 | 6m return percentile | 0.90 | 0.70 | pass (scored) |
+| 4.7 | 3m return vs benchmark | 22.0% vs 3.5% | higher | pass (scored) |
+| 5.3 | P/E (hard cap, positive EPS) | 15.28 | 100.00 | pass |
+| 5.1 | P/E vs own median | 1.16 | 1.30 | pass |
+| 5.2 | PEG | n/a | 2.00 | unverified |
+| 5 | Valuation (5.1 or 5.2) | n/a | n/a | pass |
+
+Check manually before buying: promoter pledge < 5% and promoter holding not down > 2 pts over 4 quarters (2.8, 2.9); not in NSE ASM/GSM surveillance (1.3) ([research page](https://www.screener.in/company/TECHM/)).
+
+## MOMENTUM
+
+Confirmed uptrend 103, emerging 39, pullback in uptrend 3. Ranked by score (quality 40%, growth 30%, momentum 30%). Full list: Momentum tab.
+
+| Ticker | Stage | Days in stage | Score | 50/200 cross | 6m RS pctile | % from 20DMA | Fund. rules missed | Status |
+|---|---|---|---|---|---|---|---|---|
+| [IGIL.NS](https://www.screener.in/company/IGIL/) | Emerging | 22 | 0.73 | crossed 15 sessions ago | 86% | +10.6% | 2.3/2.10 | Buy signal today - bounced off its 20-day line |
+| [HEROMOTOCO.NS](https://www.screener.in/company/HEROMOTOCO/) | Emerging | 4 | 0.70 | crossed 53 sessions ago | 75% | +5.1% |  | New uptrend - waiting for the right entry price |
+| [PERSISTENT.NS](https://www.screener.in/company/PERSISTENT/) | Emerging | 34 | 0.70 | crossed 49 sessions ago | 84% | +6.0% | 3.2,3.4 | New uptrend - waiting for the right entry price |
+| [BSE.NS](https://www.screener.in/company/BSE/) | Emerging | 17 | 0.69 | crossed 3 sessions ago | 44% | +6.6% |  | New uptrend - waiting for the right entry price |
+| [ITCHOTELS.NS](https://www.screener.in/company/ITCHOTELS/) | Emerging | 17 | 0.69 | crossed 3 sessions ago | 83% | +10.0% | 2.2 | Buy signal today - broke out |
+| [LTTS.NS](https://www.screener.in/company/LTTS/) | Emerging | 26 | 0.69 | crossed 20 sessions ago | 85% | +4.9% | 2.4,2.5,3.1,3.4 | Buy signal today - bounced off its 20-day line |
+| [HCLTECH.NS](https://www.screener.in/company/HCLTECH/) | Emerging | 24 | 0.68 | crossed 16 sessions ago | 84% | +2.6% | 2.4,2.5 | New uptrend - waiting for the right entry price |
+| [KFINTECH.NS](https://www.screener.in/company/KFINTECH/) | Emerging | 4 | 0.67 | 50DMA -1.1% vs 200DMA | 77% | +5.4% |  | New uptrend - waiting for the right entry price |
+| [BHARTIARTL.NS](https://www.screener.in/company/BHARTIARTL/) | Emerging | 18 | 0.66 | crossed 12 sessions ago | 77% | +2.4% | 2.6 | Buy signal today - bounced off its 20-day line |
+| [EIHOTEL.NS](https://www.screener.in/company/EIHOTEL/) | Emerging | 2 | 0.65 | 50DMA -2.4% vs 200DMA | 71% | +10.5% | 3.2 | Buy signal today - broke out |
+| [AFFLE.NS](https://www.screener.in/company/AFFLE/) | Emerging | 4 | 0.64 | crossed 64 sessions ago | 70% | +3.7% |  | Buy signal today - broke out |
+| [CYIENT.NS](https://www.screener.in/company/CYIENT/) | Emerging | 7 | 0.64 | crossed 41 sessions ago | 89% | +7.3% | 2.4,2.5,3.2,3.4 | Too expensive versus its own history |
+| [MCX.NS](https://www.screener.in/company/MCX/) | Confirmed uptrend | 18 | 0.83 | above for 1y+ | 87% | +14.1% |  | Uptrend - waiting for the right entry price |
+| [ACE.NS](https://www.screener.in/company/ACE/) | Confirmed uptrend | 9 | 0.83 | crossed 90 sessions ago | 95% | +14.8% |  | Uptrend - waiting for the right entry price |
+| [DIVISLAB.NS](https://www.screener.in/company/DIVISLAB/) | Confirmed uptrend | 23 | 0.82 | crossed 132 sessions ago | 99% | +10.5% |  | Too expensive versus its own history |
+| [SONACOMS.NS](https://www.screener.in/company/SONACOMS/) | Confirmed uptrend | 21 | 0.79 | crossed 236 sessions ago | 95% | +1.9% |  | Too expensive versus its own history |
+| [ACUTAAS.NS](https://www.screener.in/company/ACUTAAS/) | Confirmed uptrend | 23 | 0.79 | above for 1y+ | 91% | +3.7% |  | Uptrend - waiting for the right entry price |
+| [COFORGE.NS](https://www.screener.in/company/COFORGE/) | Confirmed uptrend | 27 | 0.79 | crossed 75 sessions ago | 96% | +2.1% |  | Uptrend - waiting for the right entry price |
+| [CUPID.NS](https://www.screener.in/company/CUPID/) | Confirmed uptrend | 45 | 0.79 | above for 1y+ | 100% | +16.5% | 2.7 | No profits, or P/E over 100 |
+| [CPPLUS.NS](https://www.screener.in/company/CPPLUS/) | Confirmed uptrend | 40 | 0.78 | above for 1y+ | 98% | +5.5% | 2.7 | Uptrend - waiting for the right entry price |
+| [ETERNAL.NS](https://www.screener.in/company/ETERNAL/) | Confirmed uptrend | 24 | 0.77 | crossed 77 sessions ago | 95% | +5.4% | 2.2,2.3 | No profits, or P/E over 100 |
+| [NAVINFLUOR.NS](https://www.screener.in/company/NAVINFLUOR/) | Confirmed uptrend | 17 | 0.76 | above for 1y+ | 94% | +8.0% |  | Uptrend - waiting for the right entry price |
+| [LAURUSLABS.NS](https://www.screener.in/company/LAURUSLABS/) | Confirmed uptrend | 158 | 0.75 | above for 1y+ | 99% | +7.9% | 2.3,2.4,2.5 | No profits, or P/E over 100 |
+| [SAILIFE.NS](https://www.screener.in/company/SAILIFE/) | Confirmed uptrend | 20 | 0.75 | above for 1y+ | 97% | +4.0% |  | No profits, or P/E over 100 |
+
+## STAGE CHANGES SINCE THE LAST RUN (11)
+
+| Date | Ticker | Change | Days in previous stage |
+|---|---|---|---|
+| 2026-11-30 | [ADANIGREEN.NS](https://www.screener.in/company/ADANIGREEN/) | Confirmed uptrend -> Pullback in uptrend | 14 |
+| 2026-11-30 | [FSL.NS](https://www.screener.in/company/FSL/) | Left uptrend (now stalling) | 5 |
+| 2026-11-30 | [HAL.NS](https://www.screener.in/company/HAL/) | Entered uptrend (Confirmed uptrend) | 5 |
+| 2026-11-30 | [M&M.NS](https://www.screener.in/company/M%26M/) | Entered uptrend (Emerging) | 60 |
+| 2026-11-30 | [OBEROIRLTY.NS](https://www.screener.in/company/OBEROIRLTY/) | Entered uptrend (Confirmed uptrend) | 50 |
+| 2026-11-30 | [PNBHOUSING.NS](https://www.screener.in/company/PNBHOUSING/) | Entered uptrend (Confirmed uptrend) | 20 |
+| 2026-11-30 | [STARHEALTH.NS](https://www.screener.in/company/STARHEALTH/) | Entered uptrend (Confirmed uptrend) | 54 |
+| 2026-11-30 | [SUNPHARMA.NS](https://www.screener.in/company/SUNPHARMA/) | Entered uptrend (Emerging) | 5 |
+| 2026-11-30 | [TATACOMM.NS](https://www.screener.in/company/TATACOMM/) | Pullback in uptrend -> Confirmed uptrend | 3 |
+| 2026-11-30 | [URBANCO.NS](https://www.screener.in/company/URBANCO/) | Entered uptrend (Confirmed uptrend) | 12 |
+| 2026-11-30 | [ZYDUSLIFE.NS](https://www.screener.in/company/ZYDUSLIFE/) | Pullback in uptrend -> Confirmed uptrend | 1 |
+
+## UPTREND CHANGES SINCE LAST SESSION
+
+- Entered (9): [HAL.NS](https://www.screener.in/company/HAL/) (was stalling), [M&M.NS](https://www.screener.in/company/M%26M/) (was downtrend), [OBEROIRLTY.NS](https://www.screener.in/company/OBEROIRLTY/) (was stalling), [PNBHOUSING.NS](https://www.screener.in/company/PNBHOUSING/) (was stalling), [STARHEALTH.NS](https://www.screener.in/company/STARHEALTH/) (was stalling), [SUNPHARMA.NS](https://www.screener.in/company/SUNPHARMA/) (was downtrend), [TATACOMM.NS](https://www.screener.in/company/TATACOMM/) (was pullback in uptrend), [URBANCO.NS](https://www.screener.in/company/URBANCO/) (was stalling), [ZYDUSLIFE.NS](https://www.screener.in/company/ZYDUSLIFE/) (was pullback in uptrend)
+- Left (2): ADANIGREEN.NS, FSL.NS
+
+## Signals without a slot (logged to missed.csv)
+
+- IGIL.NS (pullback20, score 0.726): no free slot (11.1)
+- GESHIP.NS (pullback, score 0.713): no free slot (11.1)
+- PRIVISCL.NS (pullback, score 0.704): no free slot (11.1)
+- ICICIBANK.NS (breakout, score 0.699): no free slot (11.1)
+- AUROPHARMA.NS (breakout, score 0.697): no free slot (11.1)
+- ITCHOTELS.NS (breakout, score 0.694): no free slot (11.1)
+- MANKIND.NS (breakout, score 0.693): no free slot (11.1)
+- LTTS.NS (pullback20, score 0.692): no free slot (11.1)
+- OBEROIRLTY.NS (breakout, score 0.691): no free slot (11.1)
+- FEDERALBNK.NS (breakout, score 0.69): no free slot (11.1)
+- HAL.NS (breakout, score 0.679): no free slot (11.1)
+- MINDACORP.NS (pullback20, score 0.676): no free slot (11.1)
+- MOTHERSON.NS (breakout, score 0.674): no free slot (11.1)
+- PHOENIXLTD.NS (breakout, score 0.665): no free slot (11.1)
+- ACMESOLAR.NS (pullback, score 0.661): no free slot (11.1)
+- BHARTIARTL.NS (pullback20, score 0.659): no free slot (11.1)
+- TVSMOTOR.NS (breakout, score 0.654): no free slot (11.1)
+- EIHOTEL.NS (breakout, score 0.653): no free slot (11.1)
+- CDSL.NS (breakout, score 0.649): no free slot (11.1)
+- AFFLE.NS (breakout, score 0.644): no free slot (11.1)
+- BEML.NS (breakout, score 0.617): no free slot (11.1)
+- JSWSTEEL.NS (pullback20, score 0.597): no free slot (11.1)
+- LT.NS (pullback20, score 0.58): no free slot (11.1)
+- BBOX.NS (pullback, score 0.463): no free slot (11.1)
+
+
+Report saved to /home/runner/work/quality-momentum/quality-momentum/reports/india/2026-11-30.md
