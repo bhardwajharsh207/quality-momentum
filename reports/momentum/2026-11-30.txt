@@ -1,0 +1,29 @@
+Bullish momentum (INDIA 2026-11-30, US 2026-11-30)
+
+INDIA: NEW MOMENTUM
+  IGIL           Emerging, uptrend 22 days    Setup skipped: all position slots are full
+  HEROMOTOCO     Emerging, uptrend 55 days    Wait: above ₹5,895 or dip to ₹5,290
+  PERSISTENT     Emerging, uptrend 53 days    Missed: wait for pullback
+  BSE            Emerging, uptrend 18 days    Wait: above ₹3,990 or dip to ₹3,488
+  ITCHOTELS      Emerging, uptrend 18 days    Setup skipped: all position slots are full
+
+INDIA: ONGOING MOMENTUM
+  MCX            Confirmed, uptrend 276 days  Wait: above ₹3,900 or dip to ₹3,381
+  ACE            Confirmed, uptrend 104 days  Still buyable to ₹1,360
+  DIVISLAB       Confirmed, uptrend 151 days  Wait: above ₹12,158 or dip to ₹10,003
+  SONACOMS       Confirmed, uptrend 239 days  Near breakout ₹926
+  ACUTAAS        Confirmed, uptrend 276 days  Still buyable to ₹4,193
+
+US: NEW MOMENTUM
+  COST           Emerging, uptrend 27 days    Near breakout $1,098
+  CBOE           Emerging, uptrend 31 days    BUY at or below $377
+  ACN            Emerging, uptrend 34 days    Still buyable to $244
+  STE            Emerging, uptrend 16 days    Buy zone (20-day avg $232)
+  SBUX           Emerging, uptrend 13 days    Watch only (lagging)
+
+US: ONGOING MOMENTUM
+  REGN           Confirmed, uptrend 68 days   Still buyable to $1,036
+  EXPD           Confirmed, uptrend 281 days  Watch only (US: trend too old)
+  COP            Confirmed, uptrend 237 days  Watch only (US: trend too old)
+  DIS            Confirmed, uptrend 50 days   BUY at or below $134
+  EOG            Confirmed, uptrend 199 days  Watch only (US: trend too old)

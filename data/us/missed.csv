@@ -56,3 +56,6 @@ date,ticker,score,setup,reason
 2026-11-25,UHS,0.503,pullback,no free slot (11.1)
 2026-11-27,GEHC,0.575,pullback20,no free slot (11.1)
 2026-11-27,UHS,0.51,pullback,no free slot (11.1)
+2026-11-30,CME,0.602,pullback20,no free slot (11.1)
+2026-11-30,ULTA,0.595,pullback,6C results due 2026-12-03
+2026-11-30,LMT,0.534,pullback,no free slot (11.1)
