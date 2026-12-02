@@ -61,3 +61,8 @@ date,ticker,score,setup,reason
 2026-11-30,LMT,0.534,pullback,no free slot (11.1)
 2026-12-01,CME,0.606,pullback20,no free slot (11.1)
 2026-12-01,RCL,0.587,pullback20,no free slot (11.1)
+2026-12-02,JKHY,0.603,pullback20,no free slot (11.1)
+2026-12-02,PG,0.583,pullback20,no free slot (11.1)
+2026-12-02,ROP,0.576,pullback20,no free slot (11.1)
+2026-12-02,PTC,0.57,pullback20,no free slot (11.1)
+2026-12-02,ERIE,0.549,pullback20,no free slot (11.1)

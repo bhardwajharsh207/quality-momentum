@@ -88,3 +88,10 @@ date,ticker,setup,limit,structure_low,result
 2026-12-01,CBOE,pullback20,382.116,345.8408,BUY
 2026-12-01,CME,pullback20,334.7715,301.0,no free slot (11.1)
 2026-12-01,RCL,pullback20,347.76,304.0,no free slot (11.1)
+2026-12-02,CBOE,pullback20,387.282,345.8408,BUY
+2026-12-02,TYL,pullback20,441.8925,402.69,BUY
+2026-12-02,JKHY,pullback20,189.756,171.25,no free slot (11.1)
+2026-12-02,PG,pullback20,183.036,169.83,no free slot (11.1)
+2026-12-02,ROP,pullback20,512.925,457.67,no free slot (11.1)
+2026-12-02,PTC,pullback20,206.724,195.5,no free slot (11.1)
+2026-12-02,ERIE,pullback20,291.774,269.04,no free slot (11.1)
