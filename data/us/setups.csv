@@ -84,3 +84,7 @@ date,ticker,setup,limit,structure_low,result
 2026-11-30,CME,pullback20,333.0285,301.0,no free slot (11.1)
 2026-11-30,ULTA,pullback,682.2795,613.3,6C results due 2026-12-03
 2026-11-30,LMT,pullback,641.1825,563.21,no free slot (11.1)
+2026-12-01,DIS,breakout,135.0195,101.15,BUY
+2026-12-01,CBOE,pullback20,382.116,345.8408,BUY
+2026-12-01,CME,pullback20,334.7715,301.0,no free slot (11.1)
+2026-12-01,RCL,pullback20,347.76,304.0,no free slot (11.1)
