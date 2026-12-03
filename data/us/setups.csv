@@ -95,3 +95,6 @@ date,ticker,setup,limit,structure_low,result
 2026-12-02,ROP,pullback20,512.925,457.67,no free slot (11.1)
 2026-12-02,PTC,pullback20,206.724,195.5,no free slot (11.1)
 2026-12-02,ERIE,pullback20,291.774,269.04,no free slot (11.1)
+2026-12-03,ACN,pullback,262.0695,226.02,BUY
+2026-12-03,PG,pullback20,183.897,170.94,BUY
+2026-12-03,CTSH,pullback,67.935,61.47,no free slot (11.1)
