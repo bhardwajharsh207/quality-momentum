@@ -1,6 +1,156 @@
-
-1 Failed download:
-['XOM']: OperationalError('database is locked')
 Downloading prices for 504 tickers ...
-Latest bar dates across universe: 2026-11-19: 1, 2026-12-01: 1, 2026-12-02: 500, 2026-12-03: 1
-WARNING: fetched data ends 2026-12-02, older than last processed session 2026-12-03. Yahoo returned stale data; skipping (nothing to overwrite).
+Latest bar dates across universe: 2026-12-01: 1, 2026-12-04: 502
+[Layer A] refreshing 7 stocks (new results or missing data) ...
+[Layer A] evaluating fundamentals for 7 stocks ...
+# US Quality Momentum - signals from 2026-12-04 close
+
+Data: Yahoo Finance (yfinance), fetched 2026-12-04 16:52 EST. Universe 503 stocks; 222 in a confirmed or emerging uptrend (fundamentals cached).
+
+## BUY (place before next open)
+
+| Ticker | Setup | Score | Last close | Limit (max) | Stop | Disaster GTT | Shares | Value |
+|---|---|---|---|---|---|---|---|---|
+| [ACN](https://finance.yahoo.com/quote/ACN/) | pullback | 0.68 | $256.63 | $269.46 | $236.10 | $225.83 | 3 | $770 |
+| [STE](https://finance.yahoo.com/quote/STE/) | pullback20 | 0.65 | $260.36 | $273.38 | $252.87 | $229.12 | 3 | $781 |
+
+Skip a buy if the stock opens above its limit (11.6). After buying, add a row to `data/us/positions.csv` with your actual fill price and the stop.
+
+### Proof: ACN (Information Technology)
+
+Setup: touched 50DMA zone, pullback vol 0.76x avg, closed above prior high.
+
+| Rule | Check | Value | Threshold | Result |
+|---|---|---|---|---|
+| 2.1 | Market cap | $141B | $5B | pass (scored) |
+| 2.2 | Avg ROCE (1y) | 22.8% | 10.0% | pass (scored) |
+| 2.3 | ROCE each of last 3y | 22.8% | 8.0% | unverified (scored) |
+| 2.4 | Sales CAGR (3y) | 5.0% | 10.0% | miss (scored) |
+| 2.5 | Profit CAGR (3y) | 6.8% | 12.0% | miss (scored) |
+| 2.6 | Debt / Equity | 0.42 | 0.50 | pass (scored) |
+| 2.7 | OCF / Net profit (cum.) | 1.41 | 0.80 | pass (scored) |
+| 3.1 | Qtr sales YoY | 6.2% | 15.0% | miss (scored) |
+| 3.2 | Qtr profit YoY | 40.8% | 20.0% | pass (scored) |
+| 3.3 | Profit growth acceleration | n/a | 0.0% | unverified (scored) |
+| 3.4 | Qtr EBITDA YoY | 22.1% | 15.0% | pass (scored) |
+| 4.1 | Trend stage confirmed or emerging | Confirmed uptrend | confirmed/emerging | pass |
+| 4.2 | 50DMA rising (vs 10d ago) | 230.62 vs 220.29 | higher | pass (scored) |
+| 4.2b | 200DMA rising (vs 20d ago) | 187.90 vs 187.85 | higher | pass (scored) |
+| 4.3 | 50/200 golden cross recent (entry gate) | crossed 32 sessions ago | <= 65 sessions | pass |
+| 4.4 | Close / 52w low | 2.22 | 1.30 | pass |
+| 4.5 | Close / 52w high | 0.91 | 0.75 | pass |
+| 4.6 | 6m return percentile | 0.97 | 0.70 | pass |
+| 4.7 | 3m return vs benchmark | 38.5% vs -5.5% | higher | pass |
+| 5.3 | P/E (hard cap, positive EPS) | 18.81 | 100.00 | pass |
+| 5.1 | P/E vs own median | 1.09 | 1.30 | pass |
+| 5.2 | PEG | 2.77 | 2.00 | FAIL |
+| 5 | Valuation (5.1 or 5.2) | n/a | n/a | pass |
+
+### Proof: STE (Health Care)
+
+Setup: dipped to rising 20DMA, pullback vol 0.90x avg, closed above prior high.
+
+| Rule | Check | Value | Threshold | Result |
+|---|---|---|---|---|
+| 2.1 | Market cap | $25B | $5B | pass (scored) |
+| 2.2 | Avg ROCE (4y) | 9.4% | 10.0% | miss (scored) |
+| 2.3 | ROCE each of last 3y | 8.4% | 8.0% | pass (scored) |
+| 2.4 | Sales CAGR (3y) | 9.4% | 10.0% | miss (scored) |
+| 2.5 | Profit CAGR (3y) | 94.0% | 12.0% | pass (scored) |
+| 2.6 | Debt / Equity | 0.29 | 0.50 | pass (scored) |
+| 2.7 | OCF / Net profit (cum.) | 2.24 | 0.80 | pass (scored) |
+| 3.1 | Qtr sales YoY | 8.8% | 15.0% | miss (scored) |
+| 3.2 | Qtr profit YoY | 11.4% | 20.0% | miss (scored) |
+| 3.3 | Profit growth acceleration | n/a | 0.0% | unverified (scored) |
+| 3.4 | Qtr EBITDA YoY | 9.0% | 15.0% | miss (scored) |
+| 4.1 | Trend stage confirmed or emerging | Emerging | confirmed/emerging | pass |
+| 4.2 | 50DMA rising (vs 10d ago) | 235.89 vs 225.98 | higher | pass (scored) |
+| 4.2b | 200DMA rising (vs 20d ago) | 223.36 vs 222.78 | higher | pass (scored) |
+| 4.3 | 50/200 golden cross recent (entry gate) | crossed 13 sessions ago | <= 65 sessions | pass |
+| 4.4 | Close / 52w low | 1.35 | 1.30 | pass |
+| 4.5 | Close / 52w high | 0.98 | 0.75 | pass |
+| 4.6 | 6m return percentile | 0.81 | 0.70 | pass |
+| 4.7 | 3m return vs benchmark | 16.2% vs -5.5% | higher | pass |
+| 5.3 | P/E (hard cap, positive EPS) | 30.88 | 100.00 | pass |
+| 5.1 | P/E vs own median | 0.97 | 1.30 | pass |
+| 5.2 | PEG | 0.33 | 2.00 | pass |
+| 5 | Valuation (5.1 or 5.2) | n/a | n/a | pass |
+
+## MOMENTUM
+
+Confirmed uptrend 134, emerging 88, pullback in uptrend 13. Ranked by score (quality 40%, growth 30%, momentum 30%). Full list: Momentum tab.
+
+| Ticker | Stage | Days in stage | Score | 50/200 cross | 6m RS pctile | % from 20DMA | Fund. rules missed | Status |
+|---|---|---|---|---|---|---|---|---|
+| [COST](https://finance.yahoo.com/quote/COST/) | Emerging | 31 | 0.72 | crossed 11 sessions ago | 73% | +3.0% | 2.4,3.1,3.2,3.4 | Too expensive versus its own history |
+| [CLX](https://finance.yahoo.com/quote/CLX/) | Emerging | 2 | 0.68 | 50DMA -2.1% vs 200DMA | 80% | +4.4% | 2.4,2.6 | Uptrend started too long ago for a fresh entry (US rule) |
+| [STE](https://finance.yahoo.com/quote/STE/) | Emerging | 20 | 0.65 | crossed 13 sessions ago | 81% | +1.1% | 2.2,2.4,3.1,3.2,3.4 | Buy signal today - bounced off its 20-day line |
+| [IDXX](https://finance.yahoo.com/quote/IDXX/) | Emerging | 17 | 0.65 | crossed 10 sessions ago | 86% | +2.7% | 2.4,2.6,3.1,3.2,3.4 | Buy signal today - bounced off its 20-day line |
+| [LUV](https://finance.yahoo.com/quote/LUV/) | Emerging | 14 | 0.64 | crossed 5 sessions ago | 68% | +2.6% | 2.2,2.3/2.10,2.4,2.5,2.6 | Lagging most other stocks over 6 months |
+| [YUM](https://finance.yahoo.com/quote/YUM/) | Emerging | 12 | 0.64 | crossed 1 sessions ago | 64% | +3.7% | 2.4,2.5,3.1 | Hasn't risen far enough off its 1-year low |
+| [SBUX](https://finance.yahoo.com/quote/SBUX/) | Emerging | 17 | 0.63 | crossed 7 sessions ago | 71% | +1.5% | 2.4,2.5,3.1 | New uptrend - waiting for the right entry price |
+| [MPWR](https://finance.yahoo.com/quote/MPWR/) | Emerging | 4 | 0.63 | 50DMA -2.2% vs 200DMA | 22% | +1.0% |  | Uptrend started too long ago for a fresh entry (US rule) |
+| [FTV](https://finance.yahoo.com/quote/FTV/) | Emerging | 25 | 0.63 | crossed 15 sessions ago | 63% | +2.5% | 2.2,2.3,2.4,2.5,2.6,3.1 | Lagging most other stocks over 6 months |
+| [FERG](https://finance.yahoo.com/quote/FERG/) | Emerging | 14 | 0.62 | crossed 3 sessions ago | 66% | +1.9% | 2.4,2.5,2.6,3.1 | Hasn't risen far enough off its 1-year low |
+| [RMD](https://finance.yahoo.com/quote/RMD/) | Emerging | 1 | 0.61 | crossed 40 sessions ago | 80% | +0.5% | 3.1 | Buy signal today - bounced off its 50-day line |
+| [ULTA](https://finance.yahoo.com/quote/ULTA/) | Emerging | 41 | 0.60 | crossed 28 sessions ago | 96% | +4.2% | 2.4,2.5,2.6,3.1,3.2,3.4 | Buy signal today - broke out |
+| [PANW](https://finance.yahoo.com/quote/PANW/) | Confirmed uptrend | 4 | 0.78 | crossed 132 sessions ago | 99% | +29.9% | 2.2,2.3,2.5,3.4 | Uptrend started too long ago for a fresh entry (US rule) |
+| [EXPD](https://finance.yahoo.com/quote/EXPD/) | Confirmed uptrend | 9 | 0.77 | above for 1y+ | 87% | +5.8% | 2.4,2.5 | Uptrend started too long ago for a fresh entry (US rule) |
+| [REGN](https://finance.yahoo.com/quote/REGN/) | Confirmed uptrend | 33 | 0.75 | crossed 64 sessions ago | 99% | +6.3% | 2.4,2.5 | Uptrend - waiting for the right entry price |
+| [DIS](https://finance.yahoo.com/quote/DIS/) | Confirmed uptrend | 18 | 0.73 | crossed 49 sessions ago | 88% | +5.9% | 2.2,2.3,2.4 | Uptrend - waiting for the right entry price |
+| [CBOE](https://finance.yahoo.com/quote/CBOE/) | Confirmed uptrend | 1 | 0.73 | crossed 31 sessions ago | 89% | +2.5% | 2.4 | Uptrend - waiting for the right entry price |
+| [OMC](https://finance.yahoo.com/quote/OMC/) | Confirmed uptrend | 16 | 0.72 | crossed 99 sessions ago | 84% | +4.9% | 2.3,2.4,2.6 | Uptrend started too long ago for a fresh entry (US rule) |
+| [CPAY](https://finance.yahoo.com/quote/CPAY/) | Confirmed uptrend | 20 | 0.71 | crossed 208 sessions ago | 90% | +2.6% | 2.4,2.5 | Uptrend started too long ago for a fresh entry (US rule) |
+| [NUE](https://finance.yahoo.com/quote/NUE/) | Confirmed uptrend | 2 | 0.70 | above for 1y+ | 56% | +7.7% | 2.3/2.10,2.4,2.5 | Uptrend started too long ago for a fresh entry (US rule) |
+| [WELL](https://finance.yahoo.com/quote/WELL/) | Confirmed uptrend | 19 | 0.69 | above for 1y+ | 81% | +3.4% | 2.2,2.3/2.10,2.6 | Uptrend started too long ago for a fresh entry (US rule) |
+| [ABBV](https://finance.yahoo.com/quote/ABBV/) | Confirmed uptrend | 61 | 0.69 | crossed 106 sessions ago | 87% | -0.5% | 2.3,2.4,2.5,3.1 | Uptrend started too long ago for a fresh entry (US rule) |
+| [NDAQ](https://finance.yahoo.com/quote/NDAQ/) | Confirmed uptrend | 26 | 0.69 | crossed 77 sessions ago | 86% | +2.9% | 2.4 | Uptrend started too long ago for a fresh entry (US rule) |
+| [ABNB](https://finance.yahoo.com/quote/ABNB/) | Confirmed uptrend | 12 | 0.68 | crossed 163 sessions ago | 91% | -0.2% | 2.5 | Uptrend started too long ago for a fresh entry (US rule) |
+
+## STAGE CHANGES SINCE THE LAST RUN (22)
+
+| Date | Ticker | Change | Days in previous stage |
+|---|---|---|---|
+| 2026-12-04 | [ACN](https://finance.yahoo.com/quote/ACN/) | Emerging -> Confirmed uptrend | 9 |
+| 2026-12-04 | [AMCR](https://finance.yahoo.com/quote/AMCR/) | Confirmed uptrend -> Emerging | 6 |
+| 2026-12-04 | [AMZN](https://finance.yahoo.com/quote/AMZN/) | Confirmed uptrend -> Pullback in uptrend | 4 |
+| 2026-12-04 | [ATO](https://finance.yahoo.com/quote/ATO/) | Entered uptrend (Emerging) | 100 |
+| 2026-12-04 | [CBOE](https://finance.yahoo.com/quote/CBOE/) | Emerging -> Confirmed uptrend | 34 |
+| 2026-12-04 | [COP](https://finance.yahoo.com/quote/COP/) | Confirmed uptrend -> Pullback in uptrend | 5 |
+| 2026-12-04 | [DPZ](https://finance.yahoo.com/quote/DPZ/) | Entered uptrend (Emerging) | 281 |
+| 2026-12-04 | [EL](https://finance.yahoo.com/quote/EL/) | Emerging -> Confirmed uptrend | 8 |
+| 2026-12-04 | [FISV](https://finance.yahoo.com/quote/FISV/) | Left uptrend (now downtrend) | 1 |
+| 2026-12-04 | [FOX](https://finance.yahoo.com/quote/FOX/) | Emerging -> Confirmed uptrend | 2 |
+| 2026-12-04 | [FRT](https://finance.yahoo.com/quote/FRT/) | Entered uptrend (Emerging) | 28 |
+| 2026-12-04 | [HCA](https://finance.yahoo.com/quote/HCA/) | Entered uptrend (Emerging) | 3 |
+| 2026-12-04 | [HIG](https://finance.yahoo.com/quote/HIG/) | Entered uptrend (Emerging) | 1 |
+| 2026-12-04 | [JNJ](https://finance.yahoo.com/quote/JNJ/) | Pullback in uptrend -> Confirmed uptrend | 1 |
+| 2026-12-04 | [P](https://finance.yahoo.com/quote/P/) | Left uptrend (now stalling) | 23 |
+| 2026-12-04 | [PFE](https://finance.yahoo.com/quote/PFE/) | Pullback in uptrend -> Confirmed uptrend | 12 |
+| 2026-12-04 | [REG](https://finance.yahoo.com/quote/REG/) | Entered uptrend (Emerging) | 12 |
+| 2026-12-04 | [RMD](https://finance.yahoo.com/quote/RMD/) | Entered uptrend (Emerging) | 1 |
+| 2026-12-04 | [TROW](https://finance.yahoo.com/quote/TROW/) | Entered uptrend (Pullback in uptrend) | 1 |
+| 2026-12-04 | [TXN](https://finance.yahoo.com/quote/TXN/) | Confirmed uptrend -> Pullback in uptrend | 1 |
+| 2026-12-04 | [VMC](https://finance.yahoo.com/quote/VMC/) | Entered uptrend (Emerging) | 98 |
+| 2026-12-04 | [VTR](https://finance.yahoo.com/quote/VTR/) | Entered uptrend (Emerging) | 14 |
+
+## UPTREND CHANGES SINCE LAST SESSION
+
+- Entered (11): [ATO](https://finance.yahoo.com/quote/ATO/) (was downtrend), [DPZ](https://finance.yahoo.com/quote/DPZ/) (was downtrend), [FRT](https://finance.yahoo.com/quote/FRT/) (was downtrend), [HCA](https://finance.yahoo.com/quote/HCA/) (was stalling), [HIG](https://finance.yahoo.com/quote/HIG/) (was downtrend), [JNJ](https://finance.yahoo.com/quote/JNJ/) (was pullback in uptrend), [PFE](https://finance.yahoo.com/quote/PFE/) (was pullback in uptrend), [REG](https://finance.yahoo.com/quote/REG/) (was downtrend), [RMD](https://finance.yahoo.com/quote/RMD/) (was stalling), [VMC](https://finance.yahoo.com/quote/VMC/) (was downtrend), [VTR](https://finance.yahoo.com/quote/VTR/) (was downtrend)
+- Left (4): AMZN, COP, FISV, TXN
+
+## Signals without a slot (logged to missed.csv)
+
+- IDXX (pullback20, score 0.649): no free slot (11.1)
+- TYL (pullback20, score 0.621): no free slot (11.1)
+- RMD (pullback, score 0.613): no free slot (11.1)
+- ULTA (breakout, score 0.604): no free slot (11.1)
+- DHR (pullback, score 0.599): no free slot (11.1)
+- CTSH (pullback, score 0.589): no free slot (11.1)
+- PG (pullback20, score 0.575): no free slot (11.1)
+- GEHC (pullback20, score 0.566): no free slot (11.1)
+- COR (pullback, score 0.559): no free slot (11.1)
+- ERIE (pullback20, score 0.542): no free slot (11.1)
+- ED (pullback20, score 0.533): no free slot (11.1)
+
+
+Report saved to /home/runner/work/quality-momentum/quality-momentum/reports/us/2026-12-04.md

@@ -1,0 +1,29 @@
+Bullish momentum (INDIA 2026-12-04, US 2026-12-04)
+
+INDIA: NEW MOMENTUM
+  IGIL           Emerging, uptrend 25 days    Missed: wait for pullback
+  POWERINDIA     Emerging, uptrend 1 days     Wait: above ₹33,760 or dip to ₹29,943
+  BSE            Emerging, uptrend 20 days    Wait: above ₹4,080 or dip to ₹3,555
+  ITCHOTELS      Emerging, uptrend 20 days    Missed: wait for pullback
+  KFINTECH       Emerging, uptrend 7 days     Setup skipped: all position slots are full
+
+INDIA: ONGOING MOMENTUM
+  MCX            Confirmed, uptrend 276 days  Near breakout ₹4,120
+  ACE            Confirmed, uptrend 106 days  Still buyable to ₹1,360
+  DIVISLAB       Confirmed, uptrend 153 days  Near breakout ₹12,926
+  SONACOMS       Confirmed, uptrend 241 days  Near breakout ₹969
+  ACUTAAS        Confirmed, uptrend 276 days  Near breakout ₹4,249
+
+US: NEW MOMENTUM
+  COST           Emerging, uptrend 31 days    Wait: above $1,098 or dip to $997
+  CLX            Emerging, uptrend 2 days     Watch for golden cross
+  STE            Emerging, uptrend 20 days    BUY at or below $273
+  IDXX           Emerging, uptrend 17 days    Setup skipped: all position slots are full
+  LUV            Emerging, uptrend 14 days    Watch only (lagging)
+
+US: ONGOING MOMENTUM
+  PANW           Confirmed, uptrend 137 days  Watch only (US: trend too old)
+  EXPD           Confirmed, uptrend 282 days  Watch only (US: trend too old)
+  REGN           Confirmed, uptrend 72 days   Wait: above $1,001 or dip to $864
+  DIS            Confirmed, uptrend 54 days   Still buyable to $134
+  CBOE           Confirmed, uptrend 35 days   Still buyable to $377
