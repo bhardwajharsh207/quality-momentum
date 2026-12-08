@@ -6,7 +6,6 @@ ABBV,Health Care
 ACN,Information Technology
 ADBE,Information Technology
 AMD,Information Technology
-AES,Utilities
 AFL,Financials
 A,Health Care
 APD,Materials
@@ -61,7 +60,6 @@ BAX,Health Care
 BDX,Health Care
 BRK-B,Financials
 BBY,Consumer Discretionary
-TECH,Health Care
 BIIB,Health Care
 BLK,Financials
 BX,Financials
@@ -393,6 +391,7 @@ RSG,Industrials
 RMD,Health Care
 RVTY,Health Care
 HOOD,Financials
+RKT,Financials
 ROK,Industrials
 ROL,Industrials
 ROP,Information Technology
@@ -407,6 +406,7 @@ SLB,Energy
 STX,Information Technology
 SRE,Utilities
 NOW,Information Technology
+SN,Consumer Discretionary
 SHW,Materials
 SPG,Real Estate
 SKYD,Communication Services

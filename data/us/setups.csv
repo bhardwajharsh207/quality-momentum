@@ -111,3 +111,6 @@ date,ticker,setup,limit,structure_low,result
 2026-12-04,COR,pullback,376.7505,342.46,no free slot (11.1)
 2026-12-04,ERIE,pullback20,291.585,267.03,no free slot (11.1)
 2026-12-04,ED,pullback20,127.7745,117.29,no free slot (11.1)
+2026-12-07,CBOE,pullback20,402.696,349.6,BUY
+2026-12-07,DHR,pullback,244.965,223.15,BUY
+2026-12-07,ABT,pullback,111.7935,100.4,no free slot (11.1)
