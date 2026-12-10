@@ -117,3 +117,6 @@ date,ticker,setup,limit,structure_low,result
 2026-12-08,RCL,pullback20,346.374,317.06,BUY
 2026-12-08,ABT,pullback,113.0535,100.4,BUY
 2026-12-08,BR,breakout,205.002,151.4273,no free slot (11.1)
+2026-12-09,ICE,breakout,190.155,137.3034,BUY
+2026-12-09,CME,pullback20,339.528,316.77,BUY
+2026-12-09,CCL,pullback,31.29,28.17,no free slot (11.1)
