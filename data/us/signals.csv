@@ -44,3 +44,4 @@ date,ticker,setup,close,limit,stop,shares,score
 2026-12-09,CME,pullback20,323.36,339.53,316.77,2,0.604
 2026-12-11,COR,pullback20,361.72,379.81,354.0,2,0.587
 2026-12-11,BR,breakout,196.97,205.22,181.21,4,0.508
+2026-12-14,RMD,pullback,239.58,251.56,231.15,3,0.627
