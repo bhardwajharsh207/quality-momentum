@@ -1,25 +1,17 @@
 Downloading prices for 497 tickers ...
-Latest bar dates across universe: 2026-12-14: 496
-[Layer A] evaluating fundamentals for 486 stocks ...
-  50/486
-  100/486
-  150/486
-  200/486
-  250/486
-  300/486
-  350/486
-  400/486
-  450/486
-# INDIA Quality Momentum - signals from 2026-12-14 close
+Latest bar dates across universe: 2026-12-14: 201, 2026-12-15: 295
+# INDIA Quality Momentum - signals from 2026-12-15 close
 
-Data: Yahoo Finance (yfinance), fetched 2026-12-14 21:46 IST. Universe 496 stocks; 168 in a confirmed or emerging uptrend (fundamentals refreshed today).
+Data: Yahoo Finance (yfinance), fetched 2026-12-16 10:33 IST. Universe 496 stocks; 167 in a confirmed or emerging uptrend (fundamentals cached).
+
+> Benchmark ^CRSLDX data ends 2026-12-14; relative-strength rule 4.7 uses that date.
 
 ## BUY (place before next open)
 
 | Ticker | Setup | Score | Last close | Limit (max) | Stop | Disaster GTT | Shares | Value |
 |---|---|---|---|---|---|---|---|---|
-| [CPPLUS.NS](https://www.screener.in/company/CPPLUS/) | pullback | 0.76 | ₹4,410.00 | ₹4,630.50 | ₹4,123.00 | ₹3,880.80 | 1 | ₹4,410 |
-| [GESHIP.NS](https://www.screener.in/company/GESHIP/) | pullback | 0.73 | ₹1,640.00 | ₹1,722.00 | ₹1,571.00 | ₹1,443.20 | 5 | ₹8,200 |
+| [CPPLUS.NS](https://www.screener.in/company/CPPLUS/) | pullback | 0.77 | ₹4,410.00 | ₹4,630.50 | ₹4,123.00 | ₹3,880.80 | 1 | ₹4,410 |
+| [GESHIP.NS](https://www.screener.in/company/GESHIP/) | pullback | 0.74 | ₹1,640.00 | ₹1,722.00 | ₹1,571.00 | ₹1,443.20 | 5 | ₹8,200 |
 
 Skip a buy if the stock opens above its limit (11.6). After buying, add a row to `data/india/positions.csv` with your actual fill price and the stop.
 
@@ -46,7 +38,7 @@ Setup: touched 50DMA zone, pullback vol 0.81x avg, closed above prior high.
 | 4.3 | 50/200 cross (fresh = tag, not a filter) | above for 1y+ | <= 30 sessions | miss (scored) |
 | 4.4 | Close / 52w low | 3.27 | 1.30 | pass (scored) |
 | 4.5 | Close / 52w high | 0.94 | 0.75 | pass (scored) |
-| 4.6 | 6m return percentile | 0.86 | 0.70 | pass (scored) |
+| 4.6 | 6m return percentile | 0.87 | 0.70 | pass (scored) |
 | 4.7 | 3m return vs benchmark | 17.7% vs 5.5% | higher | pass (scored) |
 | 5.3 | P/E (hard cap, positive EPS) | 87.71 | 100.00 | pass |
 | 5.1 | P/E vs own median | n/a | 1.30 | unverified |
@@ -78,7 +70,7 @@ Setup: touched 50DMA zone, pullback vol 0.90x avg, closed above prior high.
 | 4.3 | 50/200 cross (fresh = tag, not a filter) | above for 1y+ | <= 30 sessions | miss (scored) |
 | 4.4 | Close / 52w low | 1.61 | 1.30 | pass (scored) |
 | 4.5 | Close / 52w high | 0.94 | 0.75 | pass (scored) |
-| 4.6 | 6m return percentile | 0.77 | 0.70 | pass (scored) |
+| 4.6 | 6m return percentile | 0.78 | 0.70 | pass (scored) |
 | 4.7 | 3m return vs benchmark | 18.9% vs 5.5% | higher | pass (scored) |
 | 5.3 | P/E (hard cap, positive EPS) | 5.29 | 100.00 | pass |
 | 5.1 | P/E vs own median | n/a | 1.30 | unverified |
@@ -89,72 +81,67 @@ Check manually before buying: promoter pledge < 5% and promoter holding not down
 
 ## MOMENTUM
 
-Confirmed uptrend 114, emerging 54, pullback in uptrend 4. Ranked by score (quality 40%, growth 30%, momentum 30%). Full list: Momentum tab.
+Confirmed uptrend 111, emerging 56, pullback in uptrend 9. Ranked by score (quality 40%, growth 30%, momentum 30%). Full list: Momentum tab.
 
 | Ticker | Stage | Days in stage | Score | 50/200 cross | 6m RS pctile | % from 20DMA | Fund. rules missed | Status |
 |---|---|---|---|---|---|---|---|---|
-| [FORCEMOT.NS](https://www.screener.in/company/FORCEMOT/) | Emerging | 4 | 0.79 | 50DMA -0.1% vs 200DMA | 94% | +17.1% | 3.2 | New uptrend - waiting for the right entry price |
-| [ITCHOTELS.NS](https://www.screener.in/company/ITCHOTELS/) | Emerging | 27 | 0.71 | crossed 13 sessions ago | 89% | +5.8% | 2.2 | New uptrend - waiting for the right entry price |
-| [KFINTECH.NS](https://www.screener.in/company/KFINTECH/) | Emerging | 14 | 0.71 | crossed 3 sessions ago | 84% | +5.2% |  | Too expensive versus its own history |
-| [BSE.NS](https://www.screener.in/company/BSE/) | Emerging | 27 | 0.71 | crossed 13 sessions ago | 55% | +3.9% |  | New uptrend - waiting for the right entry price |
-| [HCLTECH.NS](https://www.screener.in/company/HCLTECH/) | Emerging | 34 | 0.70 | crossed 26 sessions ago | 91% | +5.8% | 2.4,2.5 | Too expensive versus its own history |
-| [IGIL.NS](https://www.screener.in/company/IGIL/) | Emerging | 32 | 0.70 | crossed 25 sessions ago | 86% | +0.6% | 2.3/2.10 | New uptrend - waiting for the right entry price |
-| [LTTS.NS](https://www.screener.in/company/LTTS/) | Emerging | 36 | 0.70 | crossed 30 sessions ago | 88% | +1.7% | 2.4,2.5,3.1,3.4 | Too expensive versus its own history |
-| [MSUMI.NS](https://www.screener.in/company/MSUMI/) | Emerging | 4 | 0.69 | 50DMA -1.8% vs 200DMA | 75% | +3.6% | 2.5,2.7 | Too expensive versus its own history |
-| [EIHOTEL.NS](https://www.screener.in/company/EIHOTEL/) | Emerging | 12 | 0.68 | crossed 2 sessions ago | 84% | +8.1% | 3.2 | Buy signal today - broke out |
-| [EICHERMOT.NS](https://www.screener.in/company/EICHERMOT/) | Emerging | 14 | 0.66 | crossed 15 sessions ago | 73% | +2.8% | 3.2,3.4 | New uptrend - waiting for the right entry price |
-| [NH.NS](https://www.screener.in/company/NH/) | Emerging | 14 | 0.65 | 50DMA -0.0% vs 200DMA | 67% | +4.6% | 2.5,2.6,3.2 | Too expensive versus its own history |
-| [BHARTIARTL.NS](https://www.screener.in/company/BHARTIARTL/) | Emerging | 28 | 0.63 | crossed 22 sessions ago | 69% | -3.3% | 2.6 | New uptrend - waiting for the right entry price |
-| [MCX.NS](https://www.screener.in/company/MCX/) | Confirmed uptrend | 28 | 0.83 | above for 1y+ | 94% | +5.8% |  | Uptrend - waiting for the right entry price |
-| [ACE.NS](https://www.screener.in/company/ACE/) | Confirmed uptrend | 19 | 0.82 | crossed 100 sessions ago | 94% | +4.5% |  | Uptrend - waiting for the right entry price |
-| [DIVISLAB.NS](https://www.screener.in/company/DIVISLAB/) | Confirmed uptrend | 33 | 0.82 | crossed 142 sessions ago | 99% | +7.2% |  | No profits, or P/E over 100 |
-| [COFORGE.NS](https://www.screener.in/company/COFORGE/) | Confirmed uptrend | 37 | 0.82 | crossed 85 sessions ago | 97% | +7.5% |  | Uptrend - waiting for the right entry price |
-| [SONACOMS.NS](https://www.screener.in/company/SONACOMS/) | Confirmed uptrend | 31 | 0.79 | crossed 246 sessions ago | 97% | +5.3% |  | Too expensive versus its own history |
-| [ACUTAAS.NS](https://www.screener.in/company/ACUTAAS/) | Confirmed uptrend | 33 | 0.79 | above for 1y+ | 90% | +4.2% |  | Uptrend - waiting for the right entry price |
+| [FORCEMOT.NS](https://www.screener.in/company/FORCEMOT/) | Emerging | 4 | 0.79 | 50DMA -0.1% vs 200DMA | 95% | +17.1% | 3.2 | New uptrend - waiting for the right entry price |
+| [ITCHOTELS.NS](https://www.screener.in/company/ITCHOTELS/) | Emerging | 28 | 0.71 | crossed 14 sessions ago | 86% | +4.2% | 2.2 | New uptrend - waiting for the right entry price |
+| [KFINTECH.NS](https://www.screener.in/company/KFINTECH/) | Emerging | 14 | 0.71 | crossed 3 sessions ago | 85% | +5.2% |  | Too expensive versus its own history |
+| [HCLTECH.NS](https://www.screener.in/company/HCLTECH/) | Emerging | 35 | 0.71 | crossed 27 sessions ago | 93% | +5.8% | 2.4,2.5 | Too expensive versus its own history |
+| [IGIL.NS](https://www.screener.in/company/IGIL/) | Emerging | 33 | 0.70 | crossed 26 sessions ago | 86% | +1.4% | 2.3/2.10 | New uptrend - waiting for the right entry price |
+| [LTTS.NS](https://www.screener.in/company/LTTS/) | Emerging | 36 | 0.70 | crossed 30 sessions ago | 89% | +1.7% | 2.4,2.5,3.1,3.4 | Too expensive versus its own history |
+| [MSUMI.NS](https://www.screener.in/company/MSUMI/) | Emerging | 5 | 0.70 | 50DMA -1.4% vs 200DMA | 75% | +3.8% | 2.5,2.7 | Too expensive versus its own history |
+| [BSE.NS](https://www.screener.in/company/BSE/) | Emerging | 28 | 0.70 | crossed 14 sessions ago | 49% | +2.2% |  | New uptrend - waiting for the right entry price |
+| [EIHOTEL.NS](https://www.screener.in/company/EIHOTEL/) | Emerging | 12 | 0.69 | crossed 2 sessions ago | 86% | +8.1% | 3.2 | Buy signal today - broke out |
+| [EICHERMOT.NS](https://www.screener.in/company/EICHERMOT/) | Emerging | 15 | 0.67 | crossed 16 sessions ago | 74% | +3.9% | 3.2,3.4 | New uptrend - waiting for the right entry price |
+| [PGEL.NS](https://www.screener.in/company/PGEL/) | Emerging | 11 | 0.64 | 50DMA -0.7% vs 200DMA | 75% | +0.7% | 2.7 | Too expensive versus its own history |
+| [NH.NS](https://www.screener.in/company/NH/) | Emerging | 15 | 0.64 | crossed 0 sessions ago | 64% | +3.1% | 2.5,2.6,3.2 | Too expensive versus its own history |
+| [DIVISLAB.NS](https://www.screener.in/company/DIVISLAB/) | Confirmed uptrend | 34 | 0.82 | crossed 143 sessions ago | 99% | +6.6% |  | No profits, or P/E over 100 |
+| [ACE.NS](https://www.screener.in/company/ACE/) | Confirmed uptrend | 20 | 0.82 | crossed 101 sessions ago | 93% | +3.3% |  | Uptrend - waiting for the right entry price |
+| [MCX.NS](https://www.screener.in/company/MCX/) | Confirmed uptrend | 29 | 0.82 | above for 1y+ | 92% | +1.3% |  | Uptrend - waiting for the right entry price |
+| [COFORGE.NS](https://www.screener.in/company/COFORGE/) | Confirmed uptrend | 38 | 0.82 | crossed 86 sessions ago | 98% | +6.8% |  | Uptrend - waiting for the right entry price |
+| [SONACOMS.NS](https://www.screener.in/company/SONACOMS/) | Confirmed uptrend | 32 | 0.80 | crossed 247 sessions ago | 98% | +6.7% |  | Too expensive versus its own history |
+| [ACUTAAS.NS](https://www.screener.in/company/ACUTAAS/) | Confirmed uptrend | 34 | 0.78 | above for 1y+ | 88% | +1.6% |  | Uptrend - waiting for the right entry price |
 | [NAVINFLUOR.NS](https://www.screener.in/company/NAVINFLUOR/) | Confirmed uptrend | 27 | 0.77 | above for 1y+ | 97% | +10.1% |  | Too expensive versus its own history |
-| [ETERNAL.NS](https://www.screener.in/company/ETERNAL/) | Confirmed uptrend | 34 | 0.77 | crossed 87 sessions ago | 98% | +7.2% | 2.2,2.3 | No profits, or P/E over 100 |
-| [CUPID.NS](https://www.screener.in/company/CUPID/) | Confirmed uptrend | 55 | 0.76 | above for 1y+ | 100% | +6.7% | 2.7 | No profits, or P/E over 100 |
-| [CPPLUS.NS](https://www.screener.in/company/CPPLUS/) | Confirmed uptrend | 50 | 0.76 | above for 1y+ | 86% | +4.3% | 2.7 | Buy signal today - bounced off its 50-day line |
+| [ETERNAL.NS](https://www.screener.in/company/ETERNAL/) | Confirmed uptrend | 35 | 0.77 | crossed 88 sessions ago | 98% | +7.5% | 2.2,2.3 | No profits, or P/E over 100 |
+| [CUPID.NS](https://www.screener.in/company/CUPID/) | Confirmed uptrend | 56 | 0.77 | above for 1y+ | 100% | +6.8% | 2.7 | No profits, or P/E over 100 |
+| [CPPLUS.NS](https://www.screener.in/company/CPPLUS/) | Confirmed uptrend | 50 | 0.77 | above for 1y+ | 87% | +4.3% | 2.7 | Buy signal today - bounced off its 50-day line |
 | [SAILIFE.NS](https://www.screener.in/company/SAILIFE/) | Confirmed uptrend | 30 | 0.76 | above for 1y+ | 98% | +8.2% |  | No profits, or P/E over 100 |
-| [LAURUSLABS.NS](https://www.screener.in/company/LAURUSLABS/) | Confirmed uptrend | 168 | 0.75 | above for 1y+ | 99% | +9.7% | 2.3,2.4,2.5 | No profits, or P/E over 100 |
+| [GLAXO.NS](https://www.screener.in/company/GLAXO/) | Confirmed uptrend | 5 | 0.75 | crossed 83 sessions ago | 90% | +2.0% | 2.4 | Too expensive versus its own history |
 
-## STAGE CHANGES SINCE THE LAST RUN (10)
+## STAGE CHANGES SINCE THE LAST RUN (11)
 
 | Date | Ticker | Change | Days in previous stage |
 |---|---|---|---|
-| 2026-12-14 | [AFFLE.NS](https://www.screener.in/company/AFFLE/) | Left uptrend (now stalling) | 1 |
-| 2026-12-14 | [AIIL.NS](https://www.screener.in/company/AIIL/) | Left uptrend (now stalling) | 2 |
-| 2026-12-14 | [CEMPRO.NS](https://www.screener.in/company/CEMPRO/) | Pullback in uptrend -> Confirmed uptrend | 5 |
-| 2026-12-14 | [HEROMOTOCO.NS](https://www.screener.in/company/HEROMOTOCO/) | Confirmed uptrend -> Pullback in uptrend | 9 |
-| 2026-12-14 | [J&KBANK.NS](https://www.screener.in/company/J%26KBANK/) | Left uptrend (now downtrend) | 11 |
-| 2026-12-14 | [KARURVYSYA.NS](https://www.screener.in/company/KARURVYSYA/) | Left uptrend (now stalling) | 7 |
-| 2026-12-14 | [MGL.NS](https://www.screener.in/company/MGL/) | Entered uptrend (Emerging) | 6 |
-| 2026-12-14 | [NHPC.NS](https://www.screener.in/company/NHPC/) | Left uptrend (now downtrend) | 9 |
-| 2026-12-14 | [SAGILITY.NS](https://www.screener.in/company/SAGILITY/) | Left uptrend (now stalling) | 6 |
-| 2026-12-14 | [WHIRLPOOL.NS](https://www.screener.in/company/WHIRLPOOL/) | Entered uptrend (Emerging) | 2 |
+| 2026-12-15 | [ADANIPORTS.NS](https://www.screener.in/company/ADANIPORTS/) | Confirmed uptrend -> Pullback in uptrend | 34 |
+| 2026-12-15 | [BALRAMCHIN.NS](https://www.screener.in/company/BALRAMCHIN/) | Confirmed uptrend -> Pullback in uptrend | 4 |
+| 2026-12-15 | [CENTRALBK.NS](https://www.screener.in/company/CENTRALBK/) | Entered uptrend (Emerging) | 180 |
+| 2026-12-15 | [EMAMILTD.NS](https://www.screener.in/company/EMAMILTD/) | Entered uptrend (Emerging) | 275 |
+| 2026-12-15 | [FSL.NS](https://www.screener.in/company/FSL/) | Emerging -> Confirmed uptrend | 8 |
+| 2026-12-15 | [GRAPHITE.NS](https://www.screener.in/company/GRAPHITE/) | Confirmed uptrend -> Pullback in uptrend | 3 |
+| 2026-12-15 | [HDFCLIFE.NS](https://www.screener.in/company/HDFCLIFE/) | Entered uptrend (Emerging) | 217 |
+| 2026-12-15 | [HEROMOTOCO.NS](https://www.screener.in/company/HEROMOTOCO/) | Pullback in uptrend -> Confirmed uptrend | 1 |
+| 2026-12-15 | [KARURVYSYA.NS](https://www.screener.in/company/KARURVYSYA/) | Entered uptrend (Pullback in uptrend) | 1 |
+| 2026-12-15 | [NUVOCO.NS](https://www.screener.in/company/NUVOCO/) | Confirmed uptrend -> Pullback in uptrend | 10 |
+| 2026-12-15 | [RADICO.NS](https://www.screener.in/company/RADICO/) | Confirmed uptrend -> Pullback in uptrend | 17 |
 
 ## UPTREND CHANGES SINCE LAST SESSION
 
-- Entered (3): [CEMPRO.NS](https://www.screener.in/company/CEMPRO/) (was pullback in uptrend), [MGL.NS](https://www.screener.in/company/MGL/) (was downtrend), [WHIRLPOOL.NS](https://www.screener.in/company/WHIRLPOOL/) (was downtrend)
-- Left (5): AFFLE.NS, HEROMOTOCO.NS, J&KBANK.NS, NHPC.NS, SAGILITY.NS
+- Entered (4): [CENTRALBK.NS](https://www.screener.in/company/CENTRALBK/) (was downtrend), [EMAMILTD.NS](https://www.screener.in/company/EMAMILTD/) (was downtrend), [HDFCLIFE.NS](https://www.screener.in/company/HDFCLIFE/) (was downtrend), [HEROMOTOCO.NS](https://www.screener.in/company/HEROMOTOCO/) (was pullback in uptrend)
+- Left (5): ADANIPORTS.NS, BALRAMCHIN.NS, GRAPHITE.NS, NUVOCO.NS, RADICO.NS
 
 ## Signals without a slot (logged to missed.csv)
 
-- ICICIBANK.NS (pullback20, score 0.692): no free slot (11.1)
-- EIHOTEL.NS (breakout, score 0.683): no free slot (11.1)
-- LODHA.NS (pullback, score 0.651): no free slot (11.1)
-- POONAWALLA.NS (pullback20, score 0.64): no free slot (11.1)
-- PHOENIXLTD.NS (pullback20, score 0.635): no free slot (11.1)
-- FEDERALBNK.NS (pullback, score 0.626): no free slot (11.1)
-- HDFCAMC.NS (pullback20, score 0.624): no free slot (11.1)
-- HDFCBANK.NS (pullback20, score 0.619): no free slot (11.1)
-- CEMPRO.NS (pullback, score 0.576): no free slot (11.1)
-- LICI.NS (pullback, score 0.571): no free slot (11.1)
-- APOLLOTYRE.NS (breakout, score 0.567): no free slot (11.1)
-- TATACOMM.NS (breakout, score 0.563): no free slot (11.1)
-- PVRINOX.NS (pullback20, score 0.549): no free slot (11.1)
-- M&M.NS (pullback20, score 0.522): no free slot (11.1)
-- INDUSINDBK.NS (pullback, score 0.441): no free slot (11.1)
+- KALYANKJIL.NS (pullback20, score 0.718): no free slot (11.1)
+- EIHOTEL.NS (breakout, score 0.686): no free slot (11.1)
+- POONAWALLA.NS (pullback20, score 0.643): no free slot (11.1)
+- HDFCAMC.NS (pullback20, score 0.625): no free slot (11.1)
+- CEMPRO.NS (pullback, score 0.58): no free slot (11.1)
+- APOLLOTYRE.NS (breakout, score 0.568): no free slot (11.1)
+- TATACOMM.NS (breakout, score 0.566): no free slot (11.1)
+- PVRINOX.NS (pullback20, score 0.547): no free slot (11.1)
+- INDUSINDBK.NS (pullback, score 0.444): no free slot (11.1)
 
 
-Report saved to /home/runner/work/quality-momentum/quality-momentum/reports/india/2026-12-14.md
+Report saved to /home/runner/work/quality-momentum/quality-momentum/reports/india/2026-12-15.md
