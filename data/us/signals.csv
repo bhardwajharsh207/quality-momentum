@@ -48,3 +48,4 @@ date,ticker,setup,close,limit,stop,shares,score
 2026-12-17,DG,pullback20,140.44,147.46,133.05,5,0.556
 2026-12-18,CBOE,pullback20,370.69,389.22,360.11,2,0.738
 2026-12-18,RMD,pullback,240.82,252.86,232.32,3,0.625
+2026-12-21,FOXA,pullback,71.76,75.35,67.83,11,0.689
