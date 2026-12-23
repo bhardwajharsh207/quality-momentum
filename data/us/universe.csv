@@ -12,7 +12,6 @@ APD,Materials
 ABNB,Consumer Discretionary
 AKAM,Information Technology
 ALB,Materials
-ARE,Real Estate
 ALGN,Health Care
 ALLE,Industrials
 LNT,Utilities
@@ -96,6 +95,7 @@ CF,Materials
 CRL,Health Care
 SCHW,Financials
 CHTR,Communication Services
+LNG,Energy
 CVX,Energy
 CMG,Consumer Discretionary
 CB,Financials
@@ -319,7 +319,6 @@ MPWR,Information Technology
 MNST,Consumer Staples
 MCO,Financials
 MS,Financials
-MOS,Materials
 MSI,Information Technology
 MSCI,Financials
 NDAQ,Financials
@@ -393,6 +392,7 @@ RVTY,Health Care
 HOOD,Financials
 RKT,Financials
 ROK,Industrials
+ROIV,Health Care
 ROL,Industrials
 ROP,Information Technology
 ROST,Consumer Discretionary
