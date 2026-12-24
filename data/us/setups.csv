@@ -132,3 +132,5 @@ date,ticker,setup,limit,structure_low,result
 2026-12-21,FOXA,pullback,75.348,67.83,BUY
 2026-12-22,FOXA,pullback,76.7655,67.83,BUY
 2026-12-22,LMT,pullback20,645.477,570.26,BUY
+2026-12-23,FOXA,pullback,76.7655,67.83,BUY
+2026-12-23,LMT,pullback,651.588,570.26,BUY

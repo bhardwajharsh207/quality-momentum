@@ -1,29 +1,29 @@
-Bullish momentum (INDIA 2026-12-23, US 2026-12-22)
+Bullish momentum (INDIA 2026-12-23, US 2026-12-23)
 
 INDIA: NEW MOMENTUM
-  FORCEMOT       Emerging, uptrend 10 days    Near breakout ₹27,100
-  BSE            Emerging, uptrend 33 days    Still buyable to ₹4,327
-  ITCHOTELS      Emerging, uptrend 33 days    Wait: above ₹205 or dip to ₹181
-  ENDURANCE      Emerging, uptrend 5 days     Wait: above ₹3,022 or dip to ₹2,555
-  MSUMI          Emerging, uptrend 10 days    Buy zone (20-day avg ₹39)
+  FORCEMOT       Emerging, uptrend 12 days    Near breakout ₹27,100
+  BSE            Emerging, uptrend 35 days    Still buyable to ₹4,327
+  ITCHOTELS      Emerging, uptrend 35 days    Wait: above ₹205 or dip to ₹181
+  ENDURANCE      Emerging, uptrend 7 days     Wait: above ₹3,022 or dip to ₹2,555
+  MSUMI          Emerging, uptrend 12 days    Buy zone (20-day avg ₹39)
 
 INDIA: ONGOING MOMENTUM
-  MCX            Confirmed, uptrend 276 days  Still buyable to ₹4,256
-  DIVISLAB       Confirmed, uptrend 166 days  Near breakout ₹12,924
-  COFORGE        Confirmed, uptrend 99 days   Near breakout ₹2,330
-  ACUTAAS        Confirmed, uptrend 276 days  Missed: wait for pullback
-  SONACOMS       Confirmed, uptrend 254 days  Buy zone (20-day avg ₹902)
+  MCX            Confirmed, uptrend 277 days  Still buyable to ₹4,256
+  DIVISLAB       Confirmed, uptrend 168 days  Near breakout ₹12,924
+  COFORGE        Confirmed, uptrend 101 days  Near breakout ₹2,330
+  ACUTAAS        Confirmed, uptrend 277 days  Missed: wait for pullback
+  SONACOMS       Confirmed, uptrend 256 days  Buy zone (20-day avg ₹902)
 
 US: NEW MOMENTUM
-  TKO            Emerging, uptrend 12 days    Watch only (lagging)
-  IDXX           Emerging, uptrend 29 days    Buy zone (20-day avg $661)
-  CLX            Emerging, uptrend 14 days    Wait: above $115 or dip to $101
-  STE            Emerging, uptrend 32 days    Buy zone (50-day avg $254)
-  COST           Emerging, uptrend 43 days    Buy zone (50-day avg $1,065)
+  TKO            Emerging, uptrend 13 days    Watch only (lagging)
+  IDXX           Emerging, uptrend 30 days    Near breakout $725
+  CLX            Emerging, uptrend 15 days    Watch only (lagging)
+  STE            Emerging, uptrend 33 days    Buy zone (50-day avg $254)
+  YUM            Emerging, uptrend 25 days    Wait: above $170 or dip to $160
 
 US: ONGOING MOMENTUM
   PANW           Confirmed, uptrend 149 days  Watch only (US: trend too old)
+  EXPD           Confirmed, uptrend 282 days  Watch only (US: trend too old)
+  REGN           Confirmed, uptrend 85 days   Watch only (US: trend too old)
   ABNB           Confirmed, uptrend 176 days  Watch only (US: trend too old)
-  REGN           Confirmed, uptrend 84 days   Watch only (US: trend too old)
-  EXPD           Confirmed, uptrend 281 days  Watch only (US: trend too old)
-  CBOE           Confirmed, uptrend 47 days   Still buyable to $389
+  CBOE           Confirmed, uptrend 48 days   Still buyable to $389

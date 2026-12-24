@@ -51,3 +51,5 @@ date,ticker,setup,close,limit,stop,shares,score
 2026-12-21,FOXA,pullback,71.76,75.35,67.83,11,0.689
 2026-12-22,FOXA,pullback,73.11,76.77,67.83,11,0.695
 2026-12-22,LMT,pullback20,614.74,645.48,570.26,1,0.564
+2026-12-23,FOXA,pullback,73.11,76.77,67.83,11,0.692
+2026-12-23,LMT,pullback,620.56,651.59,570.92,1,0.563
