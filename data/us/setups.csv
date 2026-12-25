@@ -134,3 +134,13 @@ date,ticker,setup,limit,structure_low,result
 2026-12-22,LMT,pullback20,645.477,570.26,BUY
 2026-12-23,FOXA,pullback,76.7655,67.83,BUY
 2026-12-23,LMT,pullback,651.588,570.26,BUY
+2026-12-24,DIS,pullback20,143.0835,124.96,BUY
+2026-12-24,FOX,pullback20,69.4785,60.575,BUY
+2026-12-24,ICE,pullback20,190.974,172.62,no free slot (11.1)
+2026-12-24,IDXX,pullback20,768.747,688.86,no free slot (11.1)
+2026-12-24,CME,pullback,338.058,304.27,no free slot (11.1)
+2026-12-24,PG,pullback20,185.3145,170.45,no free slot (11.1)
+2026-12-24,PTC,pullback,206.787,195.6,no free slot (11.1)
+2026-12-24,LMT,pullback,656.0295,573.01,no free slot (11.1)
+2026-12-24,VRSK,pullback20,226.2225,203.94,no free slot (11.1)
+2026-12-24,MSCI,pullback,686.7525,628.35,no free slot (11.1)
