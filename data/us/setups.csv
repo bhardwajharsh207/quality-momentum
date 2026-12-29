@@ -149,3 +149,8 @@ date,ticker,setup,limit,structure_low,result
 2026-12-28,TYL,pullback,432.768,402.88,no free slot (11.1)
 2026-12-28,COR,pullback20,383.628,350.04,no free slot (11.1)
 2026-12-28,GEHC,pullback,84.42,76.93,no free slot (11.1)
+2026-12-29,CBOE,pullback20,398.832,364.42,BUY
+2026-12-29,TYL,pullback,435.8025,403.49,BUY
+2026-12-29,CME,pullback,339.843,311.5,no free slot (11.1)
+2026-12-29,PTC,pullback,207.0495,196.15,no free slot (11.1)
+2026-12-29,TSN,pullback20,67.767,62.07,no free slot (11.1)
