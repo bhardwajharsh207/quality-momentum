@@ -59,3 +59,4 @@ date,ticker,setup,close,limit,stop,shares,score
 2026-12-28,ICE,pullback20,182.04,191.14,173.87,4,0.665
 2026-12-29,CBOE,pullback20,379.84,398.83,364.42,2,0.742
 2026-12-29,TYL,pullback,415.05,435.8,403.49,2,0.635
+2026-12-30,LMT,pullback,634.31,666.03,610.03,1,0.576
